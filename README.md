@@ -5,7 +5,7 @@ One Homebrew tap for the command-line tools of [nixrajput](https://github.com/ni
 | Tool | Install | Status |
 | --- | --- | --- |
 | [siphon](https://github.com/nixrajput/siphon) - backup, restore and sync for databases | `brew install nixrajput/tap/siphon` | available |
-| keepwake | `brew install nixrajput/tap/keepwake` | after its first release |
+| [keepwake](https://github.com/nixrajput/keepwake) - keeps your computer awake | `brew install nixrajput/tap/keepwake` | available |
 
 Each command adds the tap and installs the tool in one step. Homebrew then trusts only that tool, not the whole tap.
 
