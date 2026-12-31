@@ -1,25 +1,25 @@
 class Keepwake < Formula
   desc "Keep the computer awake for a set time"
   homepage "https://github.com/nixrajput/keepwake"
-  version "0.1.0"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nixrajput/keepwake/releases/download/v0.1.0/keepwake-aarch64-apple-darwin.tar.xz"
-      sha256 "465c44bde4c574df267f933af99890fca8d16042ee73782ddead9569e262e7c0"
+      url "https://github.com/nixrajput/keepwake/releases/download/v0.1.3/keepwake-aarch64-apple-darwin.tar.xz"
+      sha256 "111bfc1bf6fe397a65210a7d769b8b7548a41520cafc078d5e2c01a24801fd63"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nixrajput/keepwake/releases/download/v0.1.0/keepwake-x86_64-apple-darwin.tar.xz"
-      sha256 "5af6b57a01b1b1e18ff763524d14a33b7a9b498a1d7da5a5e1348423007a82c0"
+      url "https://github.com/nixrajput/keepwake/releases/download/v0.1.3/keepwake-x86_64-apple-darwin.tar.xz"
+      sha256 "ce10c22eeec7b6adfddddcc4bb7e718eb1114cc06129d48378fa3d5a517f4c4c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nixrajput/keepwake/releases/download/v0.1.0/keepwake-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "15e633eebd1d20a7e1d703fcf189a11abe001b3e1046fb464df62129eb3109e3"
+      url "https://github.com/nixrajput/keepwake/releases/download/v0.1.3/keepwake-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "eb27b54926036b6186f471e011c70569878de4ba4acce0f7d5de6bf8a187b842"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nixrajput/keepwake/releases/download/v0.1.0/keepwake-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "23cc694e755c9be03b0344773b18906eb26104223e031507095e5e2e400bf7d0"
+      url "https://github.com/nixrajput/keepwake/releases/download/v0.1.3/keepwake-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1904b4148740f29b138cbf29277356c2ae9bb98617384c3dbead47ff6e6a71bb"
     end
   end
   license "MIT"
